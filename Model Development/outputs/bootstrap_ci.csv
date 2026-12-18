@@ -1,0 +1,10 @@
+model,metric,estimate,ci_low,ci_high
+logreg,auroc,0.672,0.6586,0.6845
+logreg,auprc,0.205,0.1907,0.221
+logreg,precision@10%,0.2584,0.2362,0.2806
+rf,auroc,0.6764,0.663,0.6889
+rf,auprc,0.2087,0.1949,0.2247
+rf,precision@10%,0.2618,0.2436,0.288
+gbm,auroc,0.6807,0.6679,0.694
+gbm,auprc,0.227,0.2108,0.2452
+gbm,precision@10%,0.2746,0.253,0.2995

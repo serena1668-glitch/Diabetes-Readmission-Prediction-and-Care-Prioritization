@@ -1,0 +1,10 @@
+comparison,metric,diff,ci_low,ci_high,significant_95%
+gbm - logreg,auroc,0.0087,0.0017,0.0161,True
+gbm - logreg,auprc,0.022,0.0115,0.0326,True
+gbm - logreg,precision@10%,0.0162,0.0,0.035,False
+gbm - rf,auroc,0.0043,-0.0017,0.0103,False
+gbm - rf,auprc,0.0184,0.0088,0.028,True
+gbm - rf,precision@10%,0.0128,-0.0061,0.0283,False
+rf - logreg,auroc,0.0044,-0.0013,0.01,False
+rf - logreg,auprc,0.0036,-0.0024,0.0104,False
+rf - logreg,precision@10%,0.0034,-0.0081,0.0229,False

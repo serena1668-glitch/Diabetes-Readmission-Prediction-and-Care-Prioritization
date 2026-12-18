@@ -1,0 +1,27 @@
+{
+  "logreg": {
+    "params": {
+      "penalty": "l1",
+      "C": 0.1,
+      "solver": "liblinear",
+      "class_weight": "balanced"
+    },
+    "val_auroc": 0.6673
+  },
+  "rf": {
+    "params": {
+      "max_depth": 20,
+      "min_samples_leaf": 20,
+      "class_weight": null
+    },
+    "val_auroc": 0.6705
+  },
+  "gbm": {
+    "params": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31,
+      "l2_regularization": 1.0
+    },
+    "val_auroc": 0.6688
+  }
+}
